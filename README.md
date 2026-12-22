@@ -18,6 +18,9 @@ Chili crisp is the frying fat and the seasoning in one spoonful: its chili-infus
 
 ## Run it
 
+Running `python3 main.py` writes the entry line to `/output/entry.txt`.
+Want a quick local look? Pass an optional path and the line lands there instead:
+
 ```sh
 python3 main.py              # writes /output/entry.txt
 python3 main.py /tmp/entry.txt  # or write somewhere else for testing
